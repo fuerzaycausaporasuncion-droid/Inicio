@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Fuerza y Causa Republicana - Asunción</title>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --colorado: #FF0000;
+            --amarillo: #FFD700;
+            --blanco: #ffffff;
+            --fondo-gris: #f8f9fa;
+            --texto: #2d3436;
+            --whatsapp: #25D366;
+        }
+
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+        body {
+            margin: 0; padding: 0;
+            font-family: 'Inter', sans-serif;
+            color: var(--texto);
+            background: linear-gradient(135deg, var(--colorado) 50%, var(--fondo-gris) 50%);
+            background-attachment: fixed;
+            min-height: 100vh;
+        }
+
+        /* --- LOGO --- */
+        .header-logo {
+            background: var(--blanco);
+            padding: 25px 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+            border-bottom: 5px solid var(--amarillo);
+        }
+
+        .logo-top { font-family: 'Archivo Black', sans-serif; color: var(--colorado); font-size: clamp(0.7rem, 4vw, 1.4rem); text-transform: uppercase; margin-bottom: 2px; }
+        .logo-main { font-family: 'Archivo Black', sans-serif; color: var(--colorado); font-size: clamp(2.2rem, 15vw, 8rem); line-height: 0.9; text-transform: uppercase; }
+        .letra-a { position: relative; display: inline-block; }
+        .letra-a::after { content: "★"; position: absolute; color: var(--blanco); font-size: 0.48em; top: 52%; left: 50%; transform: translate(-50%, -50%); }
+
+        /* --- CONTENEDOR DE BOTONES --- */
+        .menu-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 0 15px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .btn-main {
+            background: var(--colorado);
+            color: var(--blanco);
+            border: 3px solid var(--amarillo);
+            height: 60px; 
+            padding: 0 15px;
+            border-radius: 12px;
+            font-family: 'Archivo Black', sans-serif;
+            font-size: 0.85rem; 
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            width: 100%;
+            text-transform: uppercase;
+            box-shadow: 0 4px 0px #b30000;
+            transition: all 0.2s ease;
+            position: relative;
+        }
+
+        .arrow-down {
+            width: 0; height: 0; 
+            border-left: 6px solid transparent;
+            border-right: 6px solid transparent;
+            border-top: 8px solid var(--blanco);
+        }
+
+        .btn-main:active {
+            transform: translateY(2px);
+            box-shadow: 0 0px 0px #b30000;
+        }
+
+        /* --- CUADROS DESPLEGABLES --- */
+        .content-box {
+            display: none;
+            background: var(--blanco);
+            border-radius: 12px;
+            border: 3px solid var(--amarillo);
+            padding: 10px;
+            margin-top: -5px;
+            flex-direction: column;
+            gap: 10px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        /* Estilos para las Seccionales/Zonas */
+        .sub-btn {
+            background: #eee;
+            color: var(--colorado);
+            padding: 12px;
+            border-radius: 8px;
+            font-weight: 800;
+            text-align: center;
+            cursor: pointer;
+            border: 1px solid #ddd;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        .map-img {
+            width: 100%;
+            border-radius: 8px;
+            display: none;
+            margin-top: 10px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px;
+            background: #fff;
+            border-radius: 8px;
+            text-decoration: none;
+            color: var(--colorado);
+            font-weight: 800;
+            font-size: 0.85rem;
+            border: 1px solid #eee;
+        }
+
+        .ws-icon { width: 22px; height: 22px; fill: var(--whatsapp); }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: white;
+            font-size: 0.8rem;
+            font-weight: bold;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        @media (max-width: 360px) {
+            .btn-main { font-size: 0.75rem; height: 55px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header-logo">
+        <div class="logo-top">Fuerza y Causa Republicana por</div>
+        <div class="logo-main"><span class="letra-a">A</span>SUNCION</div>
+    </header>
+
+    <div class="menu-container">
+        <a href="https://www.anr.org.py/padron-2026/" target="_blank" class="btn-main">Padrón 2026</a>
+        <a href="https://www.anr.org.py/pdf_tep/movimientos_al_17-12-2025.pdf" target="_blank" class="btn-main">Movimientos</a>
+        <a href="https://www.anr.org.py/pdf_tep/2026_REQUISITOS_PARA_SER_INTENDENTE_MUNICIPAL_Y_CONCEJALES_MUNICIPALES_TITULARES_Y_SUPLENTES_ELECCION_INTERNA_PARTIDARIA_7_DE_JUNIO_DE_2026.pdf" target="_blank" class="btn-main">Requisitos</a>
+        <a href="https://www.anr.org.py/pdf_tep/2025_ACEPTACION_A_INTENDENTE-2025_ACEPTACION_A_CONCEJAL.pdf" target="_blank" class="btn-main">Form. de Aceptación</a>
+        <a href="https://www.anr.org.py/pdf_tep/2026_PDF_pautas_para_presentacion_de_precandidaturas_ELECCCION_7_DE_JUNIO_DE_2026.pdf" target="_blank" class="btn-main">Pautas</a>
+        <a href="https://www.anr.org.py/pdf_tep/RES_228.pdf" target="_blank" class="btn-main">Convocatoria</a>
+
+        <button class="btn-main" onclick="toggleElement('zonasBox')">
+            Zonas y Seccionales <div class="arrow-down"></div>
+        </button>
+        
+        <div id="zonasBox" class="content-box">
+            <div class="sub-btn" onclick="toggleElement('imgZonaGral')">Mapa General de Zonas</div>
+            <img id="imgZonaGral" class="map-img" src="Zonasporseccionales.png" alt="Mapa General">
+
+            <div class="sub-btn" onclick="toggleElement('imgZona1')">Zona 1 - Seccionales</div>
+            <img id="imgZona1" class="map-img" src="SeccionalesZona1.png" alt="Zona 1">
+
+            <div class="sub-btn" onclick="toggleElement('imgZona2')">Zona 2 - Seccionales</div>
+            <img id="imgZona2" class="map-img" src="SeccionalesZona2.png" alt="Zona 2">
+
+            <div class="sub-btn" onclick="toggleElement('imgZona3')">Zona 3 - Seccionales</div>
+            <img id="imgZona3" class="map-img" src="SeccionalesZona3.png" alt="Zona 3">
+
+            <div class="sub-btn" onclick="toggleElement('imgZona4')">Zona 4 - Seccionales</div>
+            <img id="imgZona4" class="map-img" src="SeccionalesZona4.png" alt="Zona 4">
+        </div>
+
+        <button class="btn-main" onclick="toggleElement('contactsBox')">
+            Apoderados <div class="arrow-down"></div>
+        </button>
+        
+        <div id="contactsBox" class="content-box">
+            <a href="https://api.whatsapp.com/send?phone=595981812966" target="_blank" class="contact-link">
+                Abg. Ignacio Ramirez 
+                <svg class="ws-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=595981668771" target="_blank" class="contact-link">
+                Abg. Alberto Barrios 
+                <svg class="ws-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=595981808289" target="_blank" class="contact-link">
+                Abg. Carlos Ortiz 
+                <svg class="ws-icon" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+            </a>
+        </div>
+
+        <a href="mailto:fuerzaycausaporasuncion@gmail.com" class="btn-main">Email ✉</a>
+    </div>
+
+    <footer>
+        &copy; 2026 Fuerza y Causa Republicana - Asunción, Paraguay
+    </footer>
+
+    <script>
+        function toggleElement(id) {
+            var el = document.getElementById(id);
+            var display = window.getComputedStyle(el).display;
+            
+            if (display === "none") {
+                el.style.display = "flex";
+            } else {
+                el.style.display = "none";
+            }
+        }
+    </script>
+</body>
+</html>
